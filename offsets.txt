@@ -1,4 +1,4 @@
-# generated 2026-12-27T21:25:29.2782194-05:00 from cs2-dumper dump; build 14202
+# generated 2026-12-28T01:02:07.2666943-05:00 from cs2-dumper dump; build 14202
 build=14202
 client.entity_list=40977808
 client.local_player_controller=39019264
@@ -79,8 +79,11 @@ field.projectile_initial_pos=4784
 field.projectile_initial_vel=4796
 field.projectile_spawn_time=4840
 field.projectile_bounces=4808
+field.projectile_detonate_time=4720
 field.smoke_detonation_pos=4984
 field.smoke_did_effect=4964
 field.inferno_fire_count=6728
+field.inferno_fire_lifetime=6736
+field.decoy_effect_spawn_time=4976
 field.spotted_bits=8
 field.spotted_mask=12
