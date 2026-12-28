@@ -2,6 +2,8 @@ Clankerware — external over-the-wall ESP overlay for Counter-Strike 2 (offline
 
 QUICK START
 1. Keep this whole folder together. Do not move Clankerware.exe away from the files beside it.
+   Every launch automatically pulls the latest view.exe, offsets, driver files, README and launcher from
+   https://github.com/SmiIeMore/Clankerware-Updates (view.cfg is never overwritten, so your settings stay).
 2. Start Counter-Strike 2 and join an OFFLINE Practice with Bots match.
 3. Double-click Clankerware.exe. Approve the Windows administrator prompt (UAC).
    - On first run it may update Windows driver security settings; if it tells you to reboot, reboot and run it again.
