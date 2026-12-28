@@ -22,6 +22,8 @@ FEATURES
 - New extras: full loadout line, AIR/DUCK/PLANT flags, tiered dropped gear, projectile timers/radii, radar elevation /
   bomb radius / zoom-pan keys, per-weapon profiles, aim toggle/curves, standalone RCS, quick-stop, HUD layout editor,
   named config profiles, themes/fonts/outline, keybind conflict detector, tooltips.
+- Sticky target aim mode (default on): keeps the current target while the aim key is held; if it dies, aim does not
+  switch to another target until you release and press the aim key again.
 - ESP: boxes/corners/fill, skeleton, head circle, name/bot tag, distance, weapon/ammo, ping, health/armor bars, flags, tracers, off-screen arrows, health colors, velocity arrows.
 - Tier 1: FOV circle, aim target indicator, 2D rotating radar (camera-aligned), spectator list, custom crosshair, watermark/FPS, economy panel.
 - Tier 2: bomb timer + defuse countdown + site, round/match HUD, economy/score/ping panel, aim-punch indicator, world ESP with per-kind toggles (dropped weapons, utility/items, C4 marker, smoke, molotov, flash, HE, decoy, inferno), trajectory preview.
