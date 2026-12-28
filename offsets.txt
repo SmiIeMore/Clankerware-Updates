@@ -1,4 +1,4 @@
-# generated 2026-12-27T19:51:32.1011817-05:00 from cs2-dumper dump; build 14202
+# generated 2026-12-27T21:25:29.2782194-05:00 from cs2-dumper dump; build 14202
 build=14202
 client.entity_list=40977808
 client.local_player_controller=39019264
@@ -41,6 +41,8 @@ field.ping=2104
 field.pawn_has_defuser=2368
 field.pawn_has_helmet=2369
 field.active_weapon=96
+field.my_weapons=72
+field.c4_planting_via_use=8049
 field.owner_entity=1312
 field.attribute_manager=4752
 field.econ_item=80

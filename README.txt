@@ -1,4 +1,4 @@
-Clankerware — external over-the-wall ESP overlay for Counter-Strike 2 (offline bots / testing only)
+Clankerware ΓÇö external over-the-wall ESP overlay for Counter-Strike 2 (offline bots / testing only)
 
 QUICK START
 1. Keep this whole folder together. Do not move Clankerware.exe away from the files beside it.
@@ -18,6 +18,10 @@ QUICK START
 
 FEATURES
 - Kernel-only read transport (cs2k.sys mapped with kdmapper; no usermode memory reads, no OpenProcess handle to cs2.exe).
+- Map collision files (map_*.cwmap) power real wall radar geometry and read-only line-of-sight visibility checks.
+- New extras: full loadout line, AIR/DUCK/PLANT flags, tiered dropped gear, projectile timers/radii, radar elevation /
+  bomb radius / zoom-pan keys, per-weapon profiles, aim toggle/curves, standalone RCS, quick-stop, HUD layout editor,
+  named config profiles, themes/fonts/outline, keybind conflict detector, tooltips.
 - ESP: boxes/corners/fill, skeleton, head circle, name/bot tag, distance, weapon/ammo, ping, health/armor bars, flags, tracers, off-screen arrows, health colors, velocity arrows.
 - Tier 1: FOV circle, aim target indicator, 2D rotating radar (camera-aligned), spectator list, custom crosshair, watermark/FPS, economy panel.
 - Tier 2: bomb timer + defuse countdown + site, round/match HUD, economy/score/ping panel, aim-punch indicator, world ESP with per-kind toggles (dropped weapons, utility/items, C4 marker, smoke, molotov, flash, HE, decoy, inferno), trajectory preview.
