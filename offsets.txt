@@ -1,4 +1,4 @@
-# generated 2026-12-28T01:02:07.2666943-05:00 from cs2-dumper dump; build 14202
+# generated 2026-12-28T17:17:22.1284160-05:00 from cs2-dumper dump; build 14202
 build=14202
 client.entity_list=40977808
 client.local_player_controller=39019264
@@ -85,5 +85,10 @@ field.smoke_did_effect=4964
 field.inferno_fire_count=6728
 field.inferno_fire_lifetime=6736
 field.decoy_effect_spawn_time=4976
+field.aim_punch_predictable_angle=80
+field.aim_punch_unpredictable_angle=164
+field.mouse_sensitivity=5280
+field.aim_punch_cache_count=136
+field.aim_punch_cache_data=144
 field.spotted_bits=8
 field.spotted_mask=12
